@@ -12,7 +12,9 @@
 //      so it never browns, off the heat while still glossy so carryover heat
 //      finishes it, and a warm plate so it stays soft — exactly what keeps
 //      an omelette fluffy instead of rubbery.
-// Running the program prints the recipe, and nothing else.
+// Running the program prints the recipe, and nothing else. (Revised twice:
+// first grouped into a sections object, then returned to this direct
+// form — the printed recipe never changed.)
 
 const title = "ONE-PAN GOLDEN OMELETTE — 3 eggs, 3 minutes, fluffy and golden";
 const ingredients = [
